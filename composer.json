@@ -1,0 +1,32 @@
+{
+    "name": "lbcdev/schedule-suite",
+    "description": "Suite de horarios y reservas por franjas: núcleo puro, capa Laravel y componentes Filament.",
+    "keywords": ["laravel", "filament", "opening-hours", "schedule", "booking", "slots", "lbcdev"],
+    "license": "MIT",
+    "type": "metapackage",
+    "authors": [
+        { "name": "LBCDev", "homepage": "https://github.com/LBCDev-Libs" }
+    ],
+    "repositories": [
+        { "type": "vcs", "url": "https://github.com/LBCDev-Libs/schedule-core" },
+        { "type": "vcs", "url": "https://github.com/LBCDev-Libs/laravel-opening-hours" },
+        { "type": "vcs", "url": "https://github.com/LBCDev-Libs/laravel-slot-booking" },
+        { "type": "vcs", "url": "https://github.com/LBCDev-Libs/filament-opening-hours" },
+        { "type": "vcs", "url": "https://github.com/LBCDev-Libs/filament-slot-booking" }
+    ],
+    "require": {
+        "php": "^8.2",
+        "lbcdev/schedule-core": "^0.1",
+        "lbcdev/laravel-opening-hours": "^0.1",
+        "lbcdev/laravel-slot-booking": "^0.1"
+    },
+    "suggest": {
+        "lbcdev/filament-opening-hours": "Editor de horarios de apertura para Filament 4 y 5",
+        "lbcdev/filament-slot-booking": "Selector de huecos y gestión de reservas para Filament 4 y 5"
+    },
+    "extra": {
+        "branch-alias": { "dev-main": "0.1.x-dev" }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

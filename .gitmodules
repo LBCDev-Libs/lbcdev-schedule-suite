@@ -1,0 +1,9 @@
+[submodule "packages/schedule-core"]
+	path = packages/schedule-core
+	url = https://github.com/LBCDev-Libs/schedule-core.git
+[submodule "packages/laravel-opening-hours"]
+	path = packages/laravel-opening-hours
+	url = https://github.com/LBCDev-Libs/laravel-opening-hours.git
+[submodule "packages/laravel-slot-booking"]
+	path = packages/laravel-slot-booking
+	url = https://github.com/LBCDev-Libs/laravel-slot-booking.git
