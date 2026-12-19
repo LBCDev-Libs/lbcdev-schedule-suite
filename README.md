@@ -11,7 +11,7 @@ Este repositorio es un monorepo de referencia: cada paquete vive en su propio re
 | [schedule-core](packages/schedule-core) | Núcleo puro (sin Laravel): rangos, horario semanal, excepciones por fecha y generador de huecos con capacidad, apoyado en `spatie/opening-hours` | ✅ 0.1.0 |
 | [laravel-opening-hours](packages/laravel-opening-hours) | Horarios persistidos para modelos Eloquent: semana, excepciones, política sin horario | ✅ 0.1.0 |
 | [laravel-slot-booking](packages/laravel-slot-booking) | Huecos reservables, capacidad y reservas atómicas | ✅ 0.1.0 |
-| filament-opening-hours | Editor de horarios para Filament 4 y 5 | ✅ v0.1.0 |
+| filament-opening-hours | Editor de horarios para Filament 4 y 5 (una fila por día) | ✅ v0.2.0 |
 | filament-slot-booking | Selector de huecos y gestión de reservas para Filament 4 y 5 | ✅ v0.1.0 |
 
 ## Dependencias entre paquetes
