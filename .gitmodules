@@ -7,3 +7,9 @@
 [submodule "packages/laravel-slot-booking"]
 	path = packages/laravel-slot-booking
 	url = https://github.com/LBCDev-Libs/laravel-slot-booking.git
+[submodule "packages/filament-opening-hours"]
+	path = packages/filament-opening-hours
+	url = https://github.com/LBCDev-Libs/filament-opening-hours
+[submodule "packages/filament-slot-booking"]
+	path = packages/filament-slot-booking
+	url = https://github.com/LBCDev-Libs/filament-slot-booking
